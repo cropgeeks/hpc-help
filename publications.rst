@@ -5,6 +5,7 @@ This is a list of peer-reviewed publications that were made possible due to thei
 
 Preprints:
 
+- https://doi.org/10.48550/arXiv.2611.36013 - Incorporating non-linear mechanistic dynamics into spatio-temporal models via the SPDE approach
 - https://doi.org/10.64898/2026.05.20.726206 - Portable, multilocus DNA barcoding across the diversity of meiofauna
 - https://doi.org/10.1101/2025.10.08.681091 - Environmental DNA Reveals Reykjavík’s Human and Ecological History
 - https://doi.org/10.64898/2026.04.28.720590 - Genomic diversity of elm trees for future treescapes
