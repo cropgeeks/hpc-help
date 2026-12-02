@@ -23,6 +23,12 @@ Preprints:
 
 2026:
 
+- https://doi.org/10.1002/ajb2.70267 - Placing very long branch taxa in the plant tree of life: A case study with Dioscoreales mycoheterotrophs
+- https://doi.org/10.1038/s41586-026-11332-7 - Structural and regulatory evolution across the genus Hordeum
+- https://doi.org/10.1002/ppp3.70280 - A historical specimen of False Lingzhi (Ganoderma lucidum) resolves a 245-year-old confusion within an important medicinal mushroom group
+- https://doi.org/10.1007/s00606-026-02018-8 - Phylogenomic insights into species boundaries and relationships in Malagasy Bulbostylis (Abildgaardieae, Cyperaceae) using Angiosperms353 target sequencing
+- https://doi.org/10.1111/jse.70107 - A phylogenomic approach for a new infrageneric classification of Bulbostylis (Abildgaardieae, Cyperaceae)
+- https://doi.org/10.1002/ece3.74174 - A Spatial Analysis of Common Pheasant (Phasianus colchicus) Abundance With Reference to Protected Area Coverage in England
 - https://doi.org/10.1002/tax.70309 - Phylogenomics and gene tree discordance in Balanops (Balanopaceae) with implications for its taxonomic revision
 - https://doi.org/10.1002/ppp3.70250 - Large language models unlock large text corpora in the search for data on medicinal plants and fungi
 - https://doi.org/10.1111/nph.71287 - Barley HvBODYGUARD1 controls cuticular specialisations regulated by SHINE transcription factors
