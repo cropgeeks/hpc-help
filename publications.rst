@@ -5,6 +5,7 @@ This is a list of peer-reviewed publications that were made possible due to thei
 
 Preprints:
 
+- https://doi.org/10.64898/2026.05.20.726206 - Portable, multilocus DNA barcoding across the diversity of meiofauna
 - https://doi.org/10.1101/2025.10.08.681091 - Environmental DNA Reveals Reykjavík’s Human and Ecological History
 - https://doi.org/10.64898/2026.04.28.720590 - Genomic diversity of elm trees for future treescapes
 - https://doi.org/10.64898/2026.03.11.710847 - EoRNA2: Autonomous Data Discovery and Processing for Databasing of Gene Expression Data
