@@ -25,6 +25,7 @@ Preprints:
 
 2026:
 
+- https://doi.org/10.1371/journal.pcbi.1014722 - Balanced DNA interpolation improves learning of genetic distance-informed embeddings in plants
 - https://doi.org/10.1002/ajb2.70267 - Placing very long branch taxa in the plant tree of life: A case study with Dioscoreales mycoheterotrophs
 - https://doi.org/10.1038/s41586-026-11332-7 - Structural and regulatory evolution across the genus Hordeum
 - https://doi.org/10.1002/ppp3.70280 - A historical specimen of False Lingzhi (Ganoderma lucidum) resolves a 245-year-old confusion within an important medicinal mushroom group
