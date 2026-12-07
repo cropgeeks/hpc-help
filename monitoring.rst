@@ -10,14 +10,9 @@ https://www.cropdiversity.ac.uk/top
 
   |top|
 
-For a more detailed look at server load and network metrics etc, use Ganglia:
+The more detailed look at server load and network metrics etc offered via the Ganglia software is sadly no longer supported.
 
-https://ganglia.cropdiversity.ac.uk
-  
-  |ganglia|
-
-The Ganglia graphs are split into three sections: the **HPC** nodes, the **Storage** servers, and other **System** (management, domain-control etc) servers.
-
+Instead you are able to `ssh` from the head node into any worker node where you have a job running to perform basic diagnosis like running `top`, or looking at your job's temporary files to confirm it is running. This counts towards the jobs memory and CPU limits, and the session will end when the job ends.
 
 Disk-usage summaries
 --------------------
