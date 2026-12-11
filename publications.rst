@@ -5,6 +5,9 @@ This is a list of peer-reviewed publications that were made possible due to thei
 
 Preprints:
 
+- https://doi.org/10.64898/2026.12.07.771883 - Mycorrhizal contribution to below-ground carbon stocks in forests is mediated by environmental conditions
+- https://doi.org/10.64898/2026.10.26.761856 - Host identity and fungal source pools shape mycorrhizal assembly under carbon removal interventions in large-scale afforestation
+- https://doi.org/10.32942/X2GM52 - Ericoid mycorrhizal fungi recover from nitrogen additions in a dry heathland experiment in southern England
 - https://doi.org/10.48550/arXiv.2611.36013 - Incorporating non-linear mechanistic dynamics into spatio-temporal models via the SPDE approach
 - https://doi.org/10.64898/2026.05.20.726206 - Portable, multilocus DNA barcoding across the diversity of meiofauna
 - https://doi.org/10.1101/2025.10.08.681091 - Environmental DNA Reveals Reykjavík’s Human and Ecological History
