@@ -26,6 +26,10 @@ Preprints:
 - https://doi.org/10.1101/2022.09.13.507768 - Genomic erosion in the assessment of species extinction risk
 - https://doi.org/10.21203/rs.3.rs-5661805/v1 - Mutation of the LRG1 Rho-GAP gene is responsible for the hyper branching C-variant phenotype in the Quorn mycoprotein fungus Fusarium venenatum A3/5
 
+2027:
+
+- https://doi.org/10.1016/j.ympev.2026.108786 - Evolutionary history of Aspalathus (Fabaceae) revisited using phylogenomic data − origin, trait evolution and phylogenetic relationships
+
 2026:
 
 - https://doi.org/10.1371/journal.pcbi.1014722 - Balanced DNA interpolation improves learning of genetic distance-informed embeddings in plants
